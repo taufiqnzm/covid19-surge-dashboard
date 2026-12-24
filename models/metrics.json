@@ -1,0 +1,184 @@
+{
+  "best_model": "XGBoost",
+  "split_date": "2022-03-01",
+  "train_rows": 2193,
+  "test_rows": 666,
+  "train_pos_rate": 0.4966,
+  "test_pos_rate": 0.2928,
+  "state_thresholds": {
+    "Johor": 488.0,
+    "Pulau Pinang": 265.75,
+    "Selangor": 1582.0
+  },
+  "models": {
+    "Logistic Regression": {
+      "cv_roc_auc_mean": 0.6132,
+      "cv_roc_auc_std": 0.1738,
+      "test_roc_auc": 0.7596,
+      "precision": 0.3503,
+      "recall": 0.7744,
+      "f1_score": 0.4824,
+      "accuracy": 0.5135,
+      "confusion_matrix": [
+        [
+          191,
+          280
+        ],
+        [
+          44,
+          151
+        ]
+      ]
+    },
+    "Random Forest": {
+      "cv_roc_auc_mean": 0.636,
+      "cv_roc_auc_std": 0.1462,
+      "test_roc_auc": 0.815,
+      "precision": 0.3885,
+      "recall": 0.8308,
+      "f1_score": 0.5294,
+      "accuracy": 0.5676,
+      "confusion_matrix": [
+        [
+          216,
+          255
+        ],
+        [
+          33,
+          162
+        ]
+      ]
+    },
+    "XGBoost": {
+      "cv_roc_auc_mean": 0.6291,
+      "cv_roc_auc_std": 0.1072,
+      "test_roc_auc": 0.8289,
+      "precision": 0.3638,
+      "recall": 0.9385,
+      "f1_score": 0.5244,
+      "accuracy": 0.5015,
+      "confusion_matrix": [
+        [
+          151,
+          320
+        ],
+        [
+          12,
+          183
+        ]
+      ]
+    }
+  },
+  "top_features": [
+    {
+      "feature": "cases_ratio_to_baseline",
+      "importance": 0.1298
+    },
+    {
+      "feature": "admitted_covid_lag_7",
+      "importance": 0.0495
+    },
+    {
+      "feature": "month",
+      "importance": 0.0424
+    },
+    {
+      "feature": "cases_growth_rate_7d",
+      "importance": 0.04
+    },
+    {
+      "feature": "cases_active_lag_1",
+      "importance": 0.0372
+    },
+    {
+      "feature": "parks_lag_7",
+      "importance": 0.0344
+    },
+    {
+      "feature": "cases_7d_avg",
+      "importance": 0.0336
+    },
+    {
+      "feature": "cases_lag_14",
+      "importance": 0.0317
+    },
+    {
+      "feature": "transit_lag_7",
+      "importance": 0.0317
+    },
+    {
+      "feature": "workplaces_lag_14",
+      "importance": 0.0309
+    },
+    {
+      "feature": "cases_7d_std",
+      "importance": 0.0302
+    },
+    {
+      "feature": "cases_14d_avg",
+      "importance": 0.0293
+    }
+  ],
+  "etl_report": {
+    "rows_total": 2922,
+    "states": [
+      "Johor",
+      "Pulau Pinang",
+      "Selangor"
+    ],
+    "date_min": "2020-02-15",
+    "date_max": "2022-10-15",
+    "rows_per_state": {
+      "Johor": 974,
+      "Pulau Pinang": 974,
+      "Selangor": 974
+    },
+    "missing_before_imputation": {
+      "hosp_covid": 114,
+      "admitted_covid": 114,
+      "beds_covid": 114
+    },
+    "missing_after_imputation": 0
+  },
+  "descriptive_stats": {
+    "Johor": {
+      "count": 974,
+      "mean": 405.02,
+      "std": 616.49,
+      "min": 0.0,
+      "q1": 10.0,
+      "median": 115.0,
+      "q3_threshold": 488.0,
+      "iqr": 478.0,
+      "max": 3238.0,
+      "iqr_upper_cap": 1205.0,
+      "outliers_capped": 104
+    },
+    "Pulau Pinang": {
+      "count": 974,
+      "mean": 306.56,
+      "std": 526.0,
+      "min": 0.0,
+      "q1": 12.0,
+      "median": 123.0,
+      "q3_threshold": 265.75,
+      "iqr": 253.75,
+      "max": 2773.0,
+      "iqr_upper_cap": 646.38,
+      "outliers_capped": 121
+    },
+    "Selangor": {
+      "count": 974,
+      "mean": 1524.85,
+      "std": 2145.92,
+      "min": 0.0,
+      "q1": 71.5,
+      "median": 776.0,
+      "q3_threshold": 1582.0,
+      "iqr": 1510.5,
+      "max": 11692.0,
+      "iqr_upper_cap": 3847.75,
+      "outliers_capped": 124
+    }
+  }
+}
